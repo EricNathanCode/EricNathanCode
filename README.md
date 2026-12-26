@@ -19,7 +19,6 @@
   <a href="https://anosayo.com"><img src="assets/card-anosayo.gif" width="416" alt="AnoSayo: group food orders on one shared list. Free website."></a>
   <a href="https://ericnathancode.itch.io/clid"><img src="assets/card-clid.gif" width="416" alt="CLID: a free game that teaches SQL. Made with my capstone team."></a>
   <a href="https://github.com/EricNathanCode/auto-edit-robot"><img src="assets/card-edit.gif" width="416" alt="Auto Edit Robot: turns my clips into finished videos on my own server."></a>
-  <img src="assets/card-clips.gif" width="416" alt="Auto Clip Robot: turns long videos into short clips with captions.">
 </p>
 
 ## Tools and skills
@@ -46,8 +45,6 @@
   <img src="assets/tool-nextdotjs.png" height="30" alt="Next.js">
   <img src="assets/tool-nodedotjs.png" height="30" alt="Node.js">
   <img src="assets/tool-express.png" height="30" alt="Express">
-  <img src="assets/tool-vite.png" height="30" alt="Vite">
-  <img src="assets/tool-bootstrap.png" height="30" alt="Bootstrap">
   <img src="assets/tool-godotengine.png" height="30" alt="Godot">
   <img src="assets/tool-figma.png" height="30" alt="Figma">
 </p>
@@ -61,6 +58,16 @@
   <img src="assets/tool-mongodb.png" height="30" alt="MongoDB">
   <img src="assets/tool-oracle.png" height="30" alt="Oracle SQL Developer">
   <img src="assets/tool-supabase.png" height="30" alt="Supabase">
+  <img src="assets/tool-prisma.png" height="30" alt="Prisma">
+</p>
+
+**Hosting and cloud**
+
+<p>
+  <img src="assets/tool-vercel.png" height="30" alt="Vercel">
+  <img src="assets/tool-cloudflare.png" height="30" alt="Cloudflare">
+  <img src="assets/tool-neon.png" height="30" alt="Neon">
+  <img src="assets/tool-githubpages.png" height="30" alt="GitHub Pages">
 </p>
 
 **Home server, automation and AI**
