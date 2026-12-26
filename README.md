@@ -26,69 +26,69 @@
 **Programming languages**
 
 <p>
-  <img src="assets/tool-javascript.png" height="30" alt="JavaScript">
-  <img src="assets/tool-typescript.png" height="30" alt="TypeScript">
-  <img src="assets/tool-openjdk.png" height="30" alt="Java">
-  <img src="assets/tool-python.png" height="30" alt="Python">
-  <img src="assets/tool-php.png" height="30" alt="PHP">
-  <img src="assets/tool-gdscript.png" height="30" alt="GDScript">
-  <img src="assets/tool-sql.png" height="30" alt="SQL">
-  <img src="assets/tool-html5.png" height="30" alt="HTML5">
-  <img src="assets/tool-css3.png" height="30" alt="CSS">
+  <picture><img src="assets/tool-javascript.png" height="30" alt="JavaScript"></picture>
+  <picture><img src="assets/tool-typescript.png" height="30" alt="TypeScript"></picture>
+  <picture><img src="assets/tool-openjdk.png" height="30" alt="Java"></picture>
+  <picture><img src="assets/tool-python.png" height="30" alt="Python"></picture>
+  <picture><img src="assets/tool-php.png" height="30" alt="PHP"></picture>
+  <picture><img src="assets/tool-gdscript.png" height="30" alt="GDScript"></picture>
+  <picture><img src="assets/tool-sql.png" height="30" alt="SQL"></picture>
+  <picture><img src="assets/tool-html5.png" height="30" alt="HTML5"></picture>
+  <picture><img src="assets/tool-css3.png" height="30" alt="CSS"></picture>
 </p>
 
 **Apps, websites and games**
 
 <p>
-  <img src="assets/tool-react.png" height="30" alt="React">
-  <img src="assets/tool-react-native.png" height="30" alt="React Native">
-  <img src="assets/tool-nextdotjs.png" height="30" alt="Next.js">
-  <img src="assets/tool-nodedotjs.png" height="30" alt="Node.js">
-  <img src="assets/tool-express.png" height="30" alt="Express">
-  <img src="assets/tool-godotengine.png" height="30" alt="Godot">
-  <img src="assets/tool-figma.png" height="30" alt="Figma">
+  <picture><img src="assets/tool-react.png" height="30" alt="React"></picture>
+  <picture><img src="assets/tool-react-native.png" height="30" alt="React Native"></picture>
+  <picture><img src="assets/tool-nextdotjs.png" height="30" alt="Next.js"></picture>
+  <picture><img src="assets/tool-nodedotjs.png" height="30" alt="Node.js"></picture>
+  <picture><img src="assets/tool-express.png" height="30" alt="Express"></picture>
+  <picture><img src="assets/tool-godotengine.png" height="30" alt="Godot"></picture>
+  <picture><img src="assets/tool-figma.png" height="30" alt="Figma"></picture>
 </p>
 
 **Databases**
 
 <p>
-  <img src="assets/tool-mysql.png" height="30" alt="MySQL">
-  <img src="assets/tool-postgresql.png" height="30" alt="PostgreSQL">
-  <img src="assets/tool-sqlite.png" height="30" alt="SQLite">
-  <img src="assets/tool-mongodb.png" height="30" alt="MongoDB">
-  <img src="assets/tool-oracle.png" height="30" alt="Oracle SQL Developer">
-  <img src="assets/tool-supabase.png" height="30" alt="Supabase">
-  <img src="assets/tool-prisma.png" height="30" alt="Prisma">
+  <picture><img src="assets/tool-mysql.png" height="30" alt="MySQL"></picture>
+  <picture><img src="assets/tool-postgresql.png" height="30" alt="PostgreSQL"></picture>
+  <picture><img src="assets/tool-sqlite.png" height="30" alt="SQLite"></picture>
+  <picture><img src="assets/tool-mongodb.png" height="30" alt="MongoDB"></picture>
+  <picture><img src="assets/tool-oracle.png" height="30" alt="Oracle SQL Developer"></picture>
+  <picture><img src="assets/tool-supabase.png" height="30" alt="Supabase"></picture>
+  <picture><img src="assets/tool-prisma.png" height="30" alt="Prisma"></picture>
 </p>
 
 **Hosting and cloud**
 
 <p>
-  <img src="assets/tool-vercel.png" height="30" alt="Vercel">
-  <img src="assets/tool-cloudflare.png" height="30" alt="Cloudflare">
-  <img src="assets/tool-neon.png" height="30" alt="Neon">
-  <img src="assets/tool-githubpages.png" height="30" alt="GitHub Pages">
+  <picture><img src="assets/tool-vercel.png" height="30" alt="Vercel"></picture>
+  <picture><img src="assets/tool-cloudflare.png" height="30" alt="Cloudflare"></picture>
+  <picture><img src="assets/tool-neon.png" height="30" alt="Neon"></picture>
+  <picture><img src="assets/tool-githubpages.png" height="30" alt="GitHub Pages"></picture>
 </p>
 
 **Home server, automation and AI**
 
 <p>
-  <img src="assets/tool-proxmox.png" height="30" alt="Proxmox">
-  <img src="assets/tool-linux.png" height="30" alt="Linux">
-  <img src="assets/tool-docker.png" height="30" alt="Docker">
-  <img src="assets/tool-n8n.png" height="30" alt="n8n">
-  <img src="assets/tool-ffmpeg.png" height="30" alt="FFmpeg">
-  <img src="assets/tool-ollama.png" height="30" alt="Ollama">
-  <img src="assets/tool-llm.png" height="30" alt="Large Language Models">
-  <img src="assets/tool-claude.png" height="30" alt="Claude">
+  <picture><img src="assets/tool-proxmox.png" height="30" alt="Proxmox"></picture>
+  <picture><img src="assets/tool-linux.png" height="30" alt="Linux"></picture>
+  <picture><img src="assets/tool-docker.png" height="30" alt="Docker"></picture>
+  <picture><img src="assets/tool-n8n.png" height="30" alt="n8n"></picture>
+  <picture><img src="assets/tool-ffmpeg.png" height="30" alt="FFmpeg"></picture>
+  <picture><img src="assets/tool-ollama.png" height="30" alt="Ollama"></picture>
+  <picture><img src="assets/tool-llm.png" height="30" alt="Large Language Models"></picture>
+  <picture><img src="assets/tool-claude.png" height="30" alt="Claude"></picture>
 </p>
 
 **Everyday tools**
 
 <p>
-  <img src="assets/tool-git.png" height="30" alt="Git">
-  <img src="assets/tool-github.png" height="30" alt="GitHub">
-  <img src="assets/tool-visualstudiocode.png" height="30" alt="VS Code">
-  <img src="assets/tool-blender.png" height="30" alt="Blender">
-  <img src="assets/tool-obsidian.png" height="30" alt="Obsidian">
+  <picture><img src="assets/tool-git.png" height="30" alt="Git"></picture>
+  <picture><img src="assets/tool-github.png" height="30" alt="GitHub"></picture>
+  <picture><img src="assets/tool-visualstudiocode.png" height="30" alt="VS Code"></picture>
+  <picture><img src="assets/tool-blender.png" height="30" alt="Blender"></picture>
+  <picture><img src="assets/tool-obsidian.png" height="30" alt="Obsidian"></picture>
 </p>
