@@ -17,6 +17,7 @@
 
 <p>
   <a href="https://anosayo.com"><img src="assets/card-anosayo.gif" width="416" alt="AnoSayo: group food orders on one shared list. Free website."></a>
+  <a href="https://ericnathancode.itch.io/spivolver"><img src="assets/card-spivolver.gif" width="416" alt="Spivolver: a free horror game. See the spiders, lose the light, shoot from memory."></a>
   <a href="https://ericnathancode.itch.io/clid"><img src="assets/card-clid.gif" width="416" alt="CLID: a free game that teaches SQL. Made with my capstone team."></a>
   <a href="https://github.com/EricNathanCode/auto-edit-robot"><img src="assets/card-edit.gif" width="416" alt="Auto Edit Robot: turns my clips into finished videos on my own server."></a>
 </p>
