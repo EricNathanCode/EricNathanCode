@@ -47,6 +47,7 @@
   <picture><img src="assets/tool-nodedotjs.png" height="30" alt="Node.js"></picture>
   <picture><img src="assets/tool-express.png" height="30" alt="Express"></picture>
   <picture><img src="assets/tool-godotengine.png" height="30" alt="Godot"></picture>
+  <picture><img src="assets/tool-android.png" height="30" alt="Android"></picture>
   <picture><img src="assets/tool-figma.png" height="30" alt="Figma"></picture>
 </p>
 
